@@ -138,7 +138,7 @@ RUN strip /build/target/release/prtip
 # ==============================================================================
 # Stage 3: Alpine variant (smaller image, musl libc)
 # ==============================================================================
-FROM alpine:3.24 AS alpine
+FROM alpine:3.25 AS alpine
 
 ARG VERSION
 LABEL maintainer="ProRT-IP Contributors <noreply@github.com>"
